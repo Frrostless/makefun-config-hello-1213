@@ -1,9 +1,9 @@
 import os
 
 # 400-line config excuse entry: writes one excuse line to entry.txt.
-# Final version (v5).
+# Final version (v6, auditor-ratchet premise).
 
-ENTRY = "One line prints hello; 399 lines make sure it never accidentally prints hello to the wrong tenant at 3 a.m."
+ENTRY = "Our auditor Priya approved 1 line in 2019 and rejected 399; legal kept all 400 and told me, 'Rejection is documentation.'"
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
