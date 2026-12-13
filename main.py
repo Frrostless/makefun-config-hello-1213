@@ -2,7 +2,7 @@ import os
 
 # 400-line config excuse entry: writes one excuse line to entry.txt.
 
-ENTRY = "We A/B test the greeting: 5% of users get \"hi\" and the config holds the other 95% hostage."
+ENTRY = "I inherited 380 lines and added 20 to make the file round; round numbers pass review faster."
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
